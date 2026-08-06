@@ -2,7 +2,7 @@
 // @name         豆包对话导航条
 // @name:zh-CN   豆包对话导航条
 // @name:en      Doubao Chat Navigator
-// @namespace    https://github.com/zuoye/doubao-navigator
+// @namespace    https://github.com/zych2023/doubao-navigator
 // @version      1.2.0
 // @description  在豆包网页版对话右侧添加 pill 导航条，悬停预览问题内容，点击快速跳转到对应提问位置。类似 ChatGPT 的对话导航功能。
 // @description:zh-CN 在豆包网页版对话右侧添加 pill 导航条，悬停预览问题内容，点击快速跳转到对应提问位置。类似 ChatGPT 的对话导航功能。
@@ -13,7 +13,7 @@
 // @icon         https://www.doubao.com/favicon.ico
 // @grant        none
 // @run-at       document-end
-// @supportURL   https://github.com/zuoye/doubao-navigator/issues
+// @supportURL   https://github.com/zych2023/doubao-navigator/issues
 // ==/UserScript==
 
 (function () {
