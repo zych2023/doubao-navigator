@@ -1,7 +1,7 @@
 # 豆包对话导航条 / Doubao Chat Navigator
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Greasy Fork](https://img.shields.io/badge/Greasy%20Fork-安装脚本-green)](https://greasyfork.org/zh-CN/scripts/你的脚本ID)
+[![Greasy Fork](https://img.shields.io/badge/Greasy%20Fork-安装脚本-green)](https://greasyfork.org/zh-CN/scripts/590191-%E8%B1%86%E5%8C%85%E5%AF%B9%E8%AF%9D%E5%AF%BC%E8%88%AA%E6%9D%A1)
 
 为豆包网页版对话添加右侧导航条，类似 ChatGPT 的对话导航功能。悬停预览问题，点击快速跳转。
 
@@ -29,7 +29,7 @@
 ### 方式一：Greasy Fork（推荐）
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 浏览器扩展
-2. 访问 Greasy Fork 脚本页，点击"安装此脚本"
+2. 访问 [Greasy Fork 脚本页](https://greasyfork.org/zh-CN/scripts/590191-%E8%B1%86%E5%8C%85%E5%AF%B9%E8%AF%9D%E5%AF%BC%E8%88%AA%E6%9D%A1) → 点击 **安装此脚本**
 
 通过 Greasy Fork 安装可自动接收后续更新。
 
