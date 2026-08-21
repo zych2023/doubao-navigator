@@ -26,6 +26,14 @@
 
 ## 安装
 
+> [!IMPORTANT]
+>⚠️ 新手重要提示：安装完 Tampermonkey（油猴）扩展后，必须开启浏览器扩展权限，否则脚本安装完成也不会生效。
+>浏览器地址栏打开扩展管理：`chrome://extensions/`（Edge 为 `edge://extensions/`）
+>找到 Tampermonkey，点击「详细信息」
+>开启 **允许用户脚本 (Allow user scripts)** 开关
+>网站访问权限设置为 **在所有网站上**
+>刷新豆包网页，脚本才会正常工作。
+
 ### 方式一：Greasy Fork（推荐）
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 浏览器扩展
