@@ -27,7 +27,7 @@
 ## 安装
 
 > [!IMPORTANT]
->🌟重要提示：安装完 Tampermonkey（油猴）扩展后，必须开启浏览器扩展权限，否则脚本安装完成也不会生效。
+> ⚠️重要提示：安装完 Tampermonkey（油猴）扩展后，必须开启浏览器扩展权限，否则脚本安装完成也不会生效。
 > - 浏览器地址栏打开扩展管理：`chrome://extensions/`（Edge 为 `edge://extensions/`）
 > - 找到 Tampermonkey，点击「详细信息」
 > - 开启 **允许用户脚本 (Allow user scripts)** 开关
